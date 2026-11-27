@@ -1,11 +1,7 @@
 
 <div align="center">
 
-# ⛧ K Y R N O K ⛧
-
-*The one who belongs to the darkness.*
-
-**Gaming · Game Localization · Personal Projects**
+<img src="./banner.png.png" alt="Kyrnok Banner" width="100%">
 
 ---
 
