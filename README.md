@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**kyrnok/kyrnok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# ⛧ K Y R N O K ⛧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*The one who belongs to the darkness.*
+
+**Gaming · Game Localization · Personal Projects**
+
+---
+
+### ABOUT ME | SOBRE MIM
+
+A gaming enthusiast exploring game localization,
+creative projects and digital experiences.
+
+Entusiasta de jogos, traduções e projetos independentes.
+
+---
+
+### GAME LOCALIZATION | TRADUÇÕES
+
+| Game | Language | Status |
+| :--- | :---: | :---: |
+| Kio's Adventure | PT-BR | Coming soon |
+
+---
+
+### PROJECTS | PROJETOS
+
+A space for independent projects, experiments
+and future creations.
+
+---
+
+### PHILOSOPHY
+
+*Darkness is not the absence of identity,*  
+*but a place to discover it.*
+
+*A escuridão não é a ausência de identidade,*  
+*mas um lugar para encontrá-la.*
+
+⛧
+
+</div>
