@@ -28,7 +28,8 @@ Projetos independentes de tradução para a comunidade brasileira.
 | :--- | :---: | :---: | :---: |
 | Kio's Adventure | PT-BR | Coming soon | — |
 
-*More projects coming soon...*
+*More projects coming soon...*  
+*Mais projetos em breve...*
 
 ---
 
@@ -44,6 +45,13 @@ e futuras criações.
 
 ---
 
+### ⛧ MODS & TRANSLATIONS | MODS E TRADUÇÕES
+
+[![Nexus Mods](https://img.shields.io/badge/Nexus_Mods-B90000?style=for-the-badge&logo=nexusmods&logoColor=white)](https://www.nexusmods.com/profile/kyrnok)
+[![GameBanana](https://img.shields.io/badge/GameBanana-B90000?style=for-the-badge)](https://gamebanana.com/members/6204399)
+
+---
+
 ### ⛧ SOCIAL LINKS | REDES SOCIAIS
 
 [![Steam](https://img.shields.io/badge/Steam-B90000?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/kyrnok/)
@@ -55,6 +63,7 @@ e futuras criações.
 [![X](https://img.shields.io/badge/X-B90000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/kyrnok)
 
 ![Discord](https://img.shields.io/badge/Discord-kyrnok-B90000?style=for-the-badge&logo=discord&logoColor=white&labelColor=080808)
+[![Spotify](https://img.shields.io/badge/Spotify-B90000?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/22ki7jizj6if4unjsmoknfgqy)
 
 *One identity. Many worlds.*
 
