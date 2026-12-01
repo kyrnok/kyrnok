@@ -26,7 +26,8 @@ Projetos independentes de tradução para a comunidade brasileira.
 
 | Game | Language | Status | Download |
 | :--- | :---: | :---: | :---: |
-| Kio's Adventure | PT-BR | Coming soon | — |
+| Kio's Adventure | PT-BR | Released · v1.0.0 | [Download](https://github.com/kyrnok/kios-adventure-ptbr/releases/tag/v1.0.0) |
+| lily's world XD | PT-BR | In development | — |
 
 *More projects coming soon...*  
 *Mais projetos em breve...*
